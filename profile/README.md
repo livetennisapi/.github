@@ -63,8 +63,9 @@ Check connectivity without a key at [`GET /health`](https://api.livetennisapi.co
 
 - Free covers live and upcoming matches, current scores, players, fixtures and the tournament catalogue.
 - Basic adds completed-match history, point-by-point tapes where available, the 1968-2022 results archive and head-to-head records.
-- Pro adds match events, market prices, ranking tables and monthly history packages.
-- Ultra adds live model fields, match statistics, shot-level charting and streaming. It also includes as-of rankings and webhooks.
+- Pro is the Basic data with 10,000 calls a day and 300 a minute.
+- Ultra adds match events, market prices, ranking tables, player statistics and monthly history packages since 30 December 2026. A Pro subscription that was active when the change took effect keeps these while it runs.
+- Ultra also adds live model fields, match statistics, shot-level charting and streaming. It includes as-of rankings and webhooks too.
 
 Each plan includes the plans below it. [Compare current plans](https://livetennisapi.com/#pricing) or [upgrade an existing key](https://livetennisapi.com/subscribe/upgrade).
 The [Historical Data API](https://livetennisapi.com/historical-tennis-data-api) also has standalone plans.
